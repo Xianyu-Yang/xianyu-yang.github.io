@@ -35,7 +35,7 @@ author_profile: true
 
 - **Yang, X.**\*, ..., Bialic-Murphy L. Mycorrhizal context modifies trait–life-history relationships in forest trees. (in preparation)
 
-- Pereira, E.\*, **Yang, X.**\*, ..., Bialic-Murphy L. Beyond the fast-slow continuum: A multidimensional life-history framework for trees. (in preparation)
+- Pereira, E., **Yang, X.**, ..., Bialic-Murphy L. Beyond the fast-slow continuum: A multidimensional life-history framework for trees. (in preparation)
 
 - Bialic-Murphy L., ..., **Yang, X.**, ..., Khoury, C.\*, Crowther, T.\* (2026). Non-native tree invasions reduce functional diversity and alter biomass productivity. (submitted to _Nature Communications_)
 
